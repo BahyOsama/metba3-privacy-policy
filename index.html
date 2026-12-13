@@ -1,0 +1,1198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Privacy Policy | METBA3 - مِتْباع</title>
+
+    <meta name="description" content="Official Privacy Policy of METBA3 (مِتْباع), a modern marketplace application for buying and selling products.">
+
+    <meta name="robots" content="index, follow">
+
+    <meta name="theme-color" content="#6D28D9">
+
+    <style>
+        :root {
+            --primary: #6D28D9;
+            --primary-dark: #4C1D95;
+            --primary-light: #EDE9FE;
+            --gold: #F5B544;
+            --background: #F8F7FC;
+            --surface: #FFFFFF;
+            --text: #1F2937;
+            --muted: #6B7280;
+            --border: #E5E7EB;
+            --radius: 20px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.8;
+        }
+
+        a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .hero {
+            background: linear-gradient(
+                135deg,
+                #4C1D95 0%,
+                #6D28D9 55%,
+                #8B5CF6 100%
+            );
+            color: white;
+            padding: 65px 20px 75px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: rgba(255,255,255,0.07);
+            border-radius: 50%;
+            top: -120px;
+            right: -70px;
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            width: 220px;
+            height: 220px;
+            background: rgba(245,181,68,0.10);
+            border-radius: 50%;
+            bottom: -100px;
+            left: -60px;
+        }
+
+        .logo {
+            display: inline-block;
+            font-size: 48px;
+            font-weight: 900;
+            letter-spacing: 2px;
+            margin-bottom: 5px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .logo span {
+            color: var(--gold);
+        }
+
+        .arabic-name {
+            display: block;
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+
+        .hero h1 {
+            font-size: 30px;
+            margin: 15px 0;
+            font-weight: 700;
+        }
+
+        .hero p {
+            max-width: 650px;
+            margin: auto;
+            color: #EDE9FE;
+            font-size: 16px;
+        }
+
+        .updated {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 7px 18px;
+            border: 1px solid rgba(255,255,255,0.25);
+            border-radius: 30px;
+            background: rgba(255,255,255,0.10);
+            font-size: 13px;
+        }
+
+        .container {
+            max-width: 950px;
+            margin: -30px auto 50px;
+            padding: 0 18px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .intro-card {
+            background: var(--surface);
+            border-radius: var(--radius);
+            padding: 30px;
+            box-shadow: 0 10px 35px rgba(76,29,149,0.07);
+            border: 1px solid var(--border);
+            margin-bottom: 25px;
+        }
+
+        .intro-card h2 {
+            color: var(--primary);
+            margin-bottom: 12px;
+            font-size: 23px;
+        }
+
+        .section {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 30px;
+            margin-bottom: 20px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.02);
+        }
+
+        .section h2 {
+            font-size: 21px;
+            color: var(--primary-dark);
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section h2 .number {
+            background: var(--primary-light);
+            color: var(--primary);
+            width: 35px;
+            height: 35px;
+            border-radius: 10px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 15px;
+            flex-shrink: 0;
+        }
+
+        .section p {
+            margin-bottom: 12px;
+            color: #374151;
+        }
+
+        .section ul {
+            padding-left: 25px;
+            margin: 12px 0;
+        }
+
+        .section li {
+            margin-bottom: 8px;
+        }
+
+        .highlight {
+            background: #F5F3FF;
+            border-left: 4px solid var(--primary);
+            padding: 15px 18px;
+            border-radius: 10px;
+            margin: 15px 0;
+        }
+
+        .contact-card {
+            background: linear-gradient(
+                135deg,
+                #4C1D95,
+                #6D28D9
+            );
+            color: white;
+            border-radius: var(--radius);
+            padding: 35px;
+            text-align: center;
+            margin-top: 25px;
+        }
+
+        .contact-card h2 {
+            font-size: 25px;
+            margin-bottom: 12px;
+        }
+
+        .contact-card p {
+            color: #EDE9FE;
+            margin-bottom: 15px;
+        }
+
+        .contact-card a {
+            display: inline-block;
+            background: var(--gold);
+            color: #3B0764;
+            padding: 12px 25px;
+            border-radius: 12px;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 25px 15px;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .footer strong {
+            color: var(--primary);
+        }
+
+        .language-section {
+            border-top: 2px solid var(--border);
+            margin-top: 45px;
+            padding-top: 35px;
+        }
+
+        .language-label {
+            display: inline-block;
+            background: var(--primary-light);
+            color: var(--primary-dark);
+            padding: 5px 15px;
+            border-radius: 30px;
+            font-weight: bold;
+            font-size: 13px;
+            margin-bottom: 20px;
+        }
+
+        .arabic {
+            direction: rtl;
+            text-align: right;
+        }
+
+        .arabic .section h2 {
+            flex-direction: row;
+        }
+
+        .arabic .section ul {
+            padding-right: 25px;
+            padding-left: 0;
+        }
+
+        .arabic .highlight {
+            border-left: none;
+            border-right: 4px solid var(--primary);
+        }
+
+        .arabic .contact-card {
+            direction: rtl;
+        }
+
+        @media (max-width: 600px) {
+            .hero {
+                padding: 45px 15px 65px;
+            }
+
+            .logo {
+                font-size: 38px;
+            }
+
+            .hero h1 {
+                font-size: 24px;
+            }
+
+            .container {
+                padding: 0 12px;
+            }
+
+            .section,
+            .intro-card {
+                padding: 22px 18px;
+            }
+
+            .section h2 {
+                font-size: 18px;
+            }
+
+            .contact-card {
+                padding: 25px 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="hero">
+
+    <div class="logo">
+        MET<span>3</span>A
+    </div>
+
+    <span class="arabic-name">مِتْباع</span>
+
+    <h1>Privacy Policy</h1>
+
+    <p>
+        Your privacy matters to us. Learn how METBA3 handles,
+        protects, and respects your personal information.
+    </p>
+
+    <div class="updated">
+        Effective Date: December 13, 2026
+        <br>
+        Last Updated: December 13, 2026
+    </div>
+
+</header>
+
+<main class="container">
+
+    <div class="intro-card">
+
+        <h2>Welcome to METBA3</h2>
+
+        <p>
+            METBA3 (مِتْباع) is a marketplace application designed
+            to provide users with a convenient platform for buying
+            and selling products.
+        </p>
+
+        <p>
+            This Privacy Policy explains how information may be
+            collected, used, disclosed, and protected when you
+            use our application and related services.
+        </p>
+
+        <p>
+            By using METBA3, you acknowledge that you have read
+            and understood this Privacy Policy.
+        </p>
+
+    </div>
+
+    <!-- ENGLISH PRIVACY POLICY -->
+
+    <section class="section">
+
+        <h2><span class="number">1</span> Information We Collect</h2>
+
+        <p>
+            Depending on the features you use, METBA3 may collect
+            the following categories of information:
+        </p>
+
+        <ul>
+            <li>
+                <strong>Account Information:</strong>
+                Information you provide when creating or managing
+                your account, such as your name, email address,
+                phone number, and profile details.
+            </li>
+
+            <li>
+                <strong>Product Information:</strong>
+                Product titles, descriptions, prices, categories,
+                and images you upload when creating listings.
+            </li>
+
+            <li>
+                <strong>Communications:</strong>
+                Messages or other information exchanged through
+                communication features within the application.
+            </li>
+
+            <li>
+                <strong>Location Information:</strong>
+                Approximate or precise location information if
+                location-based features are enabled and you grant
+                the required permission.
+            </li>
+
+            <li>
+                <strong>Technical Information:</strong>
+                Device type, operating system, application version,
+                and technical information necessary for the
+                operation, security, and troubleshooting of the
+                application.
+            </li>
+
+            <li>
+                <strong>Usage Information:</strong>
+                Information relating to your interactions with
+                application features, where such information is
+                collected.
+            </li>
+        </ul>
+
+        <p>
+            We do not intentionally collect information that is
+            unnecessary for providing or improving our services.
+        </p>
+
+    </section>
+
+    <section class="section">
+
+        <h2><span class="number">2</span> How We Use Information</h2>
+
+        <p>Information may be used for the following purposes:</p>
+
+        <ul>
+            <li>Creating, maintaining, and managing user accounts.</li>
+            <li>Providing buying and selling marketplace services.</li>
+            <li>Displaying product listings and associated information.</li>
+            <li>Facilitating communication between users.</li>
+            <li>Providing relevant application features.</li>
+            <li>Maintaining the security and integrity of the platform.</li>
+            <li>Detecting, preventing, and addressing fraud or abuse.</li>
+            <li>Responding to user inquiries and support requests.</li>
+            <li>Improving application performance and user experience.</li>
+            <li>Complying with applicable legal obligations.</li>
+        </ul>
+
+    </section>
+
+    <section class="section">
+
+        <h2><span class="number">3</span> User-Generated Content</h2>
+
+        <p>
+            METBA3 allows users to create and publish marketplace
+            content, such as product listings, descriptions,
+            images, and other information.
+        </p>
+
+        <p>
+            Content that you choose to publish may be visible
+            to other users of the platform.
+        </p>
+
+        <div class="highlight">
+            Please avoid including sensitive personal information
+            in publicly visible product listings, descriptions,
+            or profile content.
+        </div>
+
+        <p>
+            Users are responsible for ensuring that the content
+            they upload is accurate, lawful, and does not violate
+            the rights of others.
+        </p>
+
+    </section>
+
+    <section class="section">
+
+        <h2><span class="number">4</span> Sharing of Information</h2>
+
+        <p>
+            METBA3 does not sell users' personal information
+            to third parties.
+        </p>
+
+        <p>
+            Information may be shared only when necessary
+            in the following circumstances:
+        </p>
+
+        <ul>
+            <li>
+                <strong>Service Providers:</strong>
+                With trusted providers that help operate,
+                maintain, host, or secure the application.
+            </li>
+
+            <li>
+                <strong>Other Users:</strong>
+                Information you intentionally make public or
+                share through marketplace features may be
+                visible to other users.
+            </li>
+
+            <li>
+                <strong>Legal Requirements:</strong>
+                When disclosure is required by applicable law,
+                regulation, legal process, or valid governmental
+                request.
+            </li>
+
+            <li>
+                <strong>Security and Protection:</strong>
+                When reasonably necessary to protect users,
+                the platform, or the rights and safety of others.
+            </li>
+        </ul>
+
+    </section>
+
+    <section class="section">
+
+        <h2><span class="number">5</span> Data Storage and Security</h2>
+
+        <p>
+            We take reasonable technical and organizational
+            measures to protect information against unauthorized
+            access, disclosure, alteration, loss, or misuse.
+        </p>
+
+        <p>
+            These measures may include access controls,
+            secure communication protocols, and appropriate
+            security practices.
+        </p>
+
+        <p>
+            However, no electronic storage system or method
+            of transmission over the Internet can be guaranteed
+            to be completely secure.
+        </p>
+
+        <p>
+            We therefore cannot guarantee absolute security
+            of your information.
+        </p>
+
+    </section>
+
+    <section class="section">
+
+        <h2><span class="number">6</span> Data Retention</h2>
+
+        <p>
+            We retain information for as long as necessary
+            to provide our services, maintain user accounts,
+            fulfill legitimate operational purposes, resolve
+            disputes, and comply with applicable legal obligations.
+        </p>
+
+        <p>
+            When information is no longer required, we take
+            reasonable steps to delete it or anonymize it,
+            subject to applicable legal and operational requirements.
+        </p>
+
+    </section>
+
+    <section class="section">
+
+        <h2><span class="number">7</span> Account and Data Deletion</h2>
+
+        <p>
+            Users may request the deletion of their METBA3
+            account and associated personal information.
+        </p>
+
+        <p>
+            To submit an account or data deletion request,
+            contact us using the email address provided
+            in the Contact Us section.
+        </p>
+
+        <p>
+            We may need to retain certain information where
+            required by law or where necessary for legitimate
+            security, fraud prevention, or dispute resolution
+            purposes.
+        </p>
+
+    </section>
+
+    <section class="section">
+
+        <h2><span class="number">8</span> Permissions</h2>
+
+        <p>
+            Depending on the features available in METBA3,
+            the application may request certain device permissions.
+        </p>
+
+        <ul>
+            <li>
+                <strong>Photos and Media:</strong>
+                To allow users to select and upload product
+                images or profile pictures.
+            </li>
+
+            <li>
+                <strong>Location:</strong>
+                To provide location-related marketplace features,
+                if enabled.
+            </li>
+
+            <li>
+                <strong>Notifications:</strong>
+                To send relevant updates, account notifications,
+                or marketplace-related alerts, if enabled.
+            </li>
+        </ul>
+
+        <p>
+            Permissions are requested only when needed for
+            the relevant functionality. Users can manage
+            available permissions through their device settings.
+        </p>
+
+    </section>
+
+    <section class="section">
+
+        <h2><span class="number">9</span> Third-Party Services</h2>
+
+        <p>
+            METBA3 may rely on third-party services to support
+            application functionality, hosting, storage,
+            authentication, or other operational purposes.
+        </p>
+
+        <p>
+            Such providers may process information according
+            to their own privacy policies and applicable
+            contractual obligations.
+        </p>
+
+        <p>
+            We encourage users to review the privacy policies
+            of any third-party services that may be involved
+            in their use of the application.
+        </p>
+
+    </section>
+
+    <section class="section">
+
+        <h2><span class="number">10</span> Children's Privacy</h2>
+
+        <p>
+            METBA3 is not intended for children under the age
+            of 13, or the minimum age required by applicable
+            law in the relevant jurisdiction.
+        </p>
+
+        <p>
+            We do not knowingly collect personal information
+            from children in violation of applicable laws.
+        </p>
+
+        <p>
+            If we become aware that personal information
+            has been collected from a child in violation
+            of applicable requirements, we will take
+            appropriate steps to address the situation.
+        </p>
+
+    </section>
+
+    <section class="section">
+
+        <h2><span class="number">11</span> Your Privacy Rights</h2>
+
+        <p>
+            Subject to applicable laws, users may have the
+            right to:
+        </p>
+
+        <ul>
+            <li>Request access to their personal information.</li>
+            <li>Request correction of inaccurate information.</li>
+            <li>Request deletion of personal information.</li>
+            <li>Withdraw consent where processing is based on consent.</li>
+            <li>Manage device permissions through device settings.</li>
+            <li>Contact us with questions or privacy concerns.</li>
+        </ul>
+
+        <p>
+            Requests may be submitted using the contact
+            information provided below.
+        </p>
+
+    </section>
+
+    <section class="section">
+
+        <h2><span class="number">12</span> Changes to This Policy</h2>
+
+        <p>
+            We may update this Privacy Policy from time
+            to time to reflect changes in the application,
+            our practices, or applicable legal requirements.
+        </p>
+
+        <p>
+            Any updated version will be published on this
+            page with a revised "Last Updated" date.
+        </p>
+
+        <p>
+            We encourage users to review this page
+            periodically.
+        </p>
+
+    </section>
+
+    <section class="section">
+
+        <h2><span class="number">13</span> Contact Us</h2>
+
+        <p>
+            If you have any questions, concerns, requests,
+            or complaints regarding this Privacy Policy
+            or the handling of your personal information,
+            please contact us.
+        </p>
+
+        <p><strong>Application:</strong> METBA3 | مِتْباع</p>
+
+        <p><strong>Developer:</strong> Bahy Osama</p>
+
+        <p><strong>Email:</strong>
+            <a href="mailto:dev.bahy1@gmail.com">
+                dev.bahy1@gmail.com
+            </a>
+        </p>
+
+    </section>
+
+    <!-- ARABIC PRIVACY POLICY -->
+
+    <div class="language-section arabic" lang="ar" dir="rtl">
+
+        <span class="language-label">النسخة العربية</span>
+
+        <div class="intro-card">
+
+            <h2>سياسة الخصوصية لتطبيق مِتْباع</h2>
+
+            <p>
+                مرحبًا بك في تطبيق مِتْباع (METBA3)، وهو تطبيق
+                سوق إلكتروني يهدف إلى تسهيل عمليات البيع والشراء
+                وربط البائعين بالمشترين من خلال منصة واحدة.
+            </p>
+
+            <p>
+                توضح سياسة الخصوصية هذه كيفية جمع المعلومات
+                واستخدامها ومعالجتها وحمايتها عند استخدام التطبيق
+                والخدمات المرتبطة به.
+            </p>
+
+            <p>
+                باستخدامك لتطبيق مِتْباع، فإنك تقر باطلاعك
+                على سياسة الخصوصية وفهمك لأحكامها.
+            </p>
+
+        </div>
+
+        <section class="section">
+
+            <h2><span class="number">١</span> المعلومات التي نجمعها</h2>
+
+            <p>
+                وفقًا للخصائص التي تستخدمها داخل التطبيق،
+                قد نقوم بجمع بعض أنواع المعلومات التالية:
+            </p>
+
+            <ul>
+                <li>
+                    <strong>معلومات الحساب:</strong>
+                    مثل الاسم والبريد الإلكتروني ورقم الهاتف
+                    وبيانات الملف الشخصي التي تقدمها عند
+                    إنشاء حسابك أو إدارته.
+                </li>
+
+                <li>
+                    <strong>معلومات المنتجات:</strong>
+                    مثل أسماء المنتجات وأوصافها وأسعارها
+                    وتصنيفاتها والصور التي تقوم برفعها.
+                </li>
+
+                <li>
+                    <strong>المراسلات:</strong>
+                    المعلومات والرسائل التي يتم تبادلها
+                    من خلال خصائص التواصل المتاحة داخل التطبيق.
+                </li>
+
+                <li>
+                    <strong>الموقع الجغرافي:</strong>
+                    قد تتم معالجة معلومات الموقع التقريبي
+                    أو الدقيق إذا كانت خصائص الموقع متاحة
+                    وقمت بمنح الإذن اللازم.
+                </li>
+
+                <li>
+                    <strong>المعلومات التقنية:</strong>
+                    مثل نوع الجهاز ونظام التشغيل وإصدار
+                    التطبيق والمعلومات اللازمة لتشغيله
+                    وتأمينه ومعالجة المشكلات الفنية.
+                </li>
+
+                <li>
+                    <strong>معلومات الاستخدام:</strong>
+                    بعض المعلومات المتعلقة بتفاعلك مع
+                    خصائص التطبيق، إذا كان جمعها متاحًا.
+                </li>
+            </ul>
+
+        </section>
+
+        <section class="section">
+
+            <h2><span class="number">٢</span> كيفية استخدام المعلومات</h2>
+
+            <p>
+                قد نستخدم المعلومات للأغراض التالية:
+            </p>
+
+            <ul>
+                <li>إنشاء حسابات المستخدمين وإدارتها.</li>
+                <li>توفير خدمات البيع والشراء داخل التطبيق.</li>
+                <li>عرض المنتجات ومعلوماتها.</li>
+                <li>تسهيل التواصل بين البائعين والمشترين.</li>
+                <li>توفير خصائص التطبيق المختلفة.</li>
+                <li>الحفاظ على أمان المنصة وسلامة المستخدمين.</li>
+                <li>اكتشاف الاحتيال أو إساءة استخدام التطبيق ومنعها.</li>
+                <li>الرد على استفسارات المستخدمين وطلبات الدعم.</li>
+                <li>تحسين أداء التطبيق وتجربة الاستخدام.</li>
+                <li>الامتثال للالتزامات القانونية المعمول بها.</li>
+            </ul>
+
+        </section>
+
+        <section class="section">
+
+            <h2><span class="number">٣</span> المحتوى الذي ينشئه المستخدم</h2>
+
+            <p>
+                يتيح تطبيق مِتْباع للمستخدمين إنشاء ونشر
+                محتوى متعلق بالبيع والشراء، مثل إعلانات
+                المنتجات والأوصاف والصور والمعلومات الأخرى.
+            </p>
+
+            <p>
+                قد يكون المحتوى الذي تختار نشره متاحًا
+                للمستخدمين الآخرين داخل المنصة.
+            </p>
+
+            <div class="highlight">
+                يرجى عدم تضمين معلومات شخصية حساسة
+                في الإعلانات أو الأوصاف أو المحتوى
+                الذي يمكن أن يكون ظاهرًا للعامة.
+            </div>
+
+            <p>
+                يتحمل المستخدم مسؤولية التأكد من أن
+                المحتوى الذي ينشره صحيح وقانوني ولا
+                ينتهك حقوق الآخرين.
+            </p>
+
+        </section>
+
+        <section class="section">
+
+            <h2><span class="number">٤</span> مشاركة المعلومات</h2>
+
+            <p>
+                لا نقوم ببيع المعلومات الشخصية للمستخدمين
+                إلى أطراف ثالثة.
+            </p>
+
+            <p>
+                قد تتم مشاركة المعلومات عند الضرورة
+                في الحالات التالية:
+            </p>
+
+            <ul>
+                <li>
+                    <strong>مقدمو الخدمات:</strong>
+                    مع الجهات التي تساعدنا في تشغيل
+                    التطبيق أو استضافته أو صيانته أو تأمينه.
+                </li>
+
+                <li>
+                    <strong>المستخدمون الآخرون:</strong>
+                    قد تكون المعلومات التي تختار نشرها
+                    أو مشاركتها متاحة للمستخدمين الآخرين.
+                </li>
+
+                <li>
+                    <strong>المتطلبات القانونية:</strong>
+                    عندما يكون الإفصاح مطلوبًا بموجب
+                    القوانين أو الإجراءات القانونية المعمول بها.
+                </li>
+
+                <li>
+                    <strong>حماية الأمان:</strong>
+                    عند الضرورة لحماية المستخدمين
+                    أو المنصة أو حقوق الآخرين وسلامتهم.
+                </li>
+            </ul>
+
+        </section>
+
+        <section class="section">
+
+            <h2><span class="number">٥</span> تخزين المعلومات وأمانها</h2>
+
+            <p>
+                نتخذ تدابير تقنية وتنظيمية معقولة
+                لحماية المعلومات من الوصول غير المصرح به
+                أو الإفصاح أو التعديل أو الفقدان أو إساءة الاستخدام.
+            </p>
+
+            <p>
+                قد تشمل هذه التدابير ضوابط الوصول
+                وبروتوكولات الاتصال الآمن وممارسات
+                الحماية المناسبة.
+            </p>
+
+            <p>
+                ومع ذلك، لا يمكن ضمان الأمان المطلق
+                لأي نظام تخزين إلكتروني أو وسيلة نقل
+                للمعلومات عبر الإنترنت.
+            </p>
+
+        </section>
+
+        <section class="section">
+
+            <h2><span class="number">٦</span> الاحتفاظ بالبيانات</h2>
+
+            <p>
+                نحتفظ بالمعلومات للمدة اللازمة لتقديم
+                الخدمات وإدارة الحسابات وتحقيق الأغراض
+                التشغيلية المشروعة وحل النزاعات
+                والامتثال للالتزامات القانونية.
+            </p>
+
+            <p>
+                عندما تصبح المعلومات غير ضرورية،
+                نتخذ خطوات معقولة لحذفها أو إخفاء
+                هويتها وفقًا للمتطلبات القانونية
+                والتشغيلية المعمول بها.
+            </p>
+
+        </section>
+
+        <section class="section">
+
+            <h2><span class="number">٧</span> حذف الحساب والبيانات</h2>
+
+            <p>
+                يمكن للمستخدمين طلب حذف حساباتهم
+                في تطبيق مِتْباع والمعلومات الشخصية
+                المرتبطة بها.
+            </p>
+
+            <p>
+                لتقديم طلب حذف الحساب أو البيانات،
+                يرجى التواصل معنا عبر البريد الإلكتروني
+                الموضح في قسم التواصل.
+            </p>
+
+            <p>
+                قد نحتاج إلى الاحتفاظ ببعض المعلومات
+                إذا كان ذلك مطلوبًا بموجب القانون
+                أو ضروريًا لأغراض الأمان أو منع الاحتيال
+                أو حل النزاعات.
+            </p>
+
+        </section>
+
+        <section class="section">
+
+            <h2><span class="number">٨</span> أذونات التطبيق</h2>
+
+            <p>
+                وفقًا للخصائص المتاحة في التطبيق،
+                قد يطلب مِتْباع بعض أذونات الجهاز.
+            </p>
+
+            <ul>
+                <li>
+                    <strong>الصور والوسائط:</strong>
+                    لتمكين المستخدم من اختيار ورفع
+                    صور المنتجات أو الصور الشخصية.
+                </li>
+
+                <li>
+                    <strong>الموقع الجغرافي:</strong>
+                    لتوفير الخصائص المتعلقة بالموقع
+                    إذا كانت متاحة.
+                </li>
+
+                <li>
+                    <strong>الإشعارات:</strong>
+                    لإرسال التحديثات والتنبيهات
+                    المتعلقة بالحساب أو التطبيق إذا كانت متاحة.
+                </li>
+            </ul>
+
+            <p>
+                يتم طلب الأذونات عند الحاجة إلى
+                الوظائف المرتبطة بها، ويمكن للمستخدم
+                إدارتها من إعدادات الجهاز.
+            </p>
+
+        </section>
+
+        <section class="section">
+
+            <h2><span class="number">٩</span> خدمات الأطراف الثالثة</h2>
+
+            <p>
+                قد يعتمد التطبيق على خدمات خارجية
+                لدعم التشغيل أو الاستضافة أو التخزين
+                أو تسجيل الدخول أو غيرها من الأغراض التشغيلية.
+            </p>
+
+            <p>
+                قد تقوم هذه الجهات بمعالجة المعلومات
+                وفقًا لسياسات الخصوصية الخاصة بها
+                والالتزامات التعاقدية المعمول بها.
+            </p>
+
+            <p>
+                ننصح المستخدمين بمراجعة سياسات
+                الخصوصية الخاصة بالخدمات الخارجية
+                ذات الصلة.
+            </p>
+
+        </section>
+
+        <section class="section">
+
+            <h2><span class="number">١٠</span> خصوصية الأطفال</h2>
+
+            <p>
+                تطبيق مِتْباع غير مخصص للأطفال
+                دون سن 13 عامًا، أو الحد الأدنى
+                للعمر الذي تحدده القوانين المعمول
+                بها في الدولة ذات الصلة.
+            </p>
+
+            <p>
+                لا نتعمد جمع المعلومات الشخصية
+                من الأطفال بما يخالف القوانين المعمول بها.
+            </p>
+
+            <p>
+                إذا علمنا بأنه تم جمع معلومات
+                شخصية من طفل بالمخالفة للمتطلبات
+                القانونية، فسنتخذ الإجراءات المناسبة.
+            </p>
+
+        </section>
+
+        <section class="section">
+
+            <h2><span class="number">١١</span> حقوق المستخدم</h2>
+
+            <p>
+                وفقًا للقوانين المعمول بها،
+                قد يكون للمستخدم الحق في:
+            </p>
+
+            <ul>
+                <li>طلب الوصول إلى معلوماته الشخصية.</li>
+                <li>طلب تصحيح المعلومات غير الدقيقة.</li>
+                <li>طلب حذف المعلومات الشخصية.</li>
+                <li>سحب الموافقة عندما تعتمد المعالجة عليها.</li>
+                <li>إدارة أذونات التطبيق من إعدادات الجهاز.</li>
+                <li>التواصل معنا بشأن الاستفسارات أو المخاوف المتعلقة بالخصوصية.</li>
+            </ul>
+
+            <p>
+                يمكن إرسال الطلبات من خلال بيانات
+                التواصل الموضحة أدناه.
+            </p>
+
+        </section>
+
+        <section class="section">
+
+            <h2><span class="number">١٢</span> التعديلات على سياسة الخصوصية</h2>
+
+            <p>
+                قد نقوم بتحديث سياسة الخصوصية
+                من وقت لآخر لمواكبة التغييرات
+                في التطبيق أو ممارساتنا أو المتطلبات القانونية.
+            </p>
+
+            <p>
+                سيتم نشر أي نسخة محدثة على
+                هذه الصفحة مع تعديل تاريخ
+                آخر تحديث.
+            </p>
+
+            <p>
+                ننصح المستخدمين بمراجعة هذه
+                الصفحة بشكل دوري.
+            </p>
+
+        </section>
+
+        <section class="section">
+
+            <h2><span class="number">١٣</span> التواصل معنا</h2>
+
+            <p>
+                إذا كانت لديك أي أسئلة أو
+                استفسارات أو طلبات أو شكاوى
+                تتعلق بسياسة الخصوصية أو
+                التعامل مع معلوماتك الشخصية،
+                يرجى التواصل معنا.
+            </p>
+
+            <p><strong>اسم التطبيق:</strong> مِتْباع | METBA3</p>
+
+            <p><strong>المطور:</strong> Bahy Osama</p>
+
+            <p><strong>البريد الإلكتروني:</strong>
+                <a href="mailto:dev.bahy1@gmail.com">
+                    dev.bahy1@gmail.com
+                </a>
+            </p>
+
+        </section>
+
+    </div>
+
+    <div class="contact-card">
+
+        <h2>METBA3 | مِتْباع</h2>
+
+        <p>
+            Buy. Sell. Connect.
+            <br>
+            بيع. اشتري. اتواصل.
+        </p>
+
+        <p>
+            For privacy inquiries and support:
+        </p>
+
+        <a href="mailto:dev.bahy1@gmail.com">
+            Contact Us
+        </a>
+
+    </div>
+
+</main>
+
+<footer class="footer">
+
+    <p>
+        © 2026 <strong>METBA3</strong> — All Rights Reserved.
+    </p>
+
+    <p>
+        Official Privacy Policy
+    </p>
+
+</footer>
+
+</body>
+</html>
